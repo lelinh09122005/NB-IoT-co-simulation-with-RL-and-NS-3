@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output artifacts
+*.mp4
+*.xml
+*_schedule.txt
+comparison_*.txt
+nbiot_stochastic_trace.xml
+nbiot_20ue_sac.xml
+
+# Models
+sac_nbiot_20ue.zip
+
+# Ignore entire ns-allinone-3.41 directory except the custom simulation scripts
+ns-allinone-3.41/**
+!ns-allinone-3.41/ns-3.41/
+!ns-allinone-3.41/ns-3.41/scratch/
+!ns-allinone-3.41/ns-3.41/scratch/nbiot_20ue_sac.cc
+!ns-allinone-3.41/ns-3.41/scratch/nbiot_stochastic.cc
